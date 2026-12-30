@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "settings": {
+    "portals": {
+      "type": "integer",
+      "default": 1,
+      "min": 1,
+      "max": 6,
+      "label": "Map device portals",
+      "description": "How many portals stand around the map device when a map is activated (1 = a single portal; the vanilla count is 6). Portals are never consumed either way."
+    }
+  }
+}
