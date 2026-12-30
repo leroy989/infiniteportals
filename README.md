@@ -5,7 +5,7 @@ single portal at the map device.
 
 - **Infinite portals:** entering a map through a portal never spends it, and the run's portals never
   expire on a timer. Travel in and out of your map as many times as you like; the portals (and the
-  run) stay until the map is finished. Dying does not close them either, matching vanilla.
+  run) stay until the map is finished. Dying does not close them either.
 - **One portal at the device:** activating a map stands a single portal around the device instead of
   six, so there is only one to click — no fighting through a ring of portals to run the next map.
 
