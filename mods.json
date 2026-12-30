@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "mods": [
+    {
+      "id": "infiniteportals",
+      "name": "Infinite Portals",
+      "description": "Map portals never run out and the map device stands a single portal by default, so traveling in and out of maps never costs a portal and there is only one to click.",
+      "author": "leroy989",
+      "version": "1.0.0",
+      "compatibleClientVersions": ["0.10.0-beta"],
+      "kind": "feature",
+      "type": "script",
+      "path": "mods/infiniteportals",
+      "depends": [],
+      "leagues": "all",
+      "settings": true
+    }
+  ]
+}

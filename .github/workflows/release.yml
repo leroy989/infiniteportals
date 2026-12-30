@@ -48,9 +48,9 @@ jobs:
       - name: Compile and check the release with Archives
         run: |
           if [[ "$GITHUB_EVENT_NAME" == push ]]; then
-            python mod/package.py --tag "$GITHUB_REF_NAME"
+            python mod/mods/infiniteportals/package.py --tag "$GITHUB_REF_NAME" --server "$GITHUB_WORKSPACE/LocalExile" --archives "$GITHUB_WORKSPACE/Archives"
           else
-            python mod/package.py
+            python mod/mods/infiniteportals/package.py --server "$GITHUB_WORKSPACE/LocalExile" --archives "$GITHUB_WORKSPACE/Archives"
           fi
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:

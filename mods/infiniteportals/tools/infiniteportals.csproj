@@ -5,7 +5,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
     <AssemblyName>$(MSBuildProjectName)</AssemblyName>
-    <LocalExileRoot Condition="'$(LocalExileRoot)' == ''">$(MSBuildThisFileDirectory)../../LocalExile</LocalExileRoot>
+    <LocalExileRoot Condition="'$(LocalExileRoot)' == ''">$(MSBuildThisFileDirectory)../../../LocalExile</LocalExileRoot>
   </PropertyGroup>
   <ItemGroup>
     <Using Remove="System.Net.Http" />
